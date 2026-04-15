@@ -1,0 +1,16 @@
+segment_id,segment_name,lifecycle_stage,churn_risk,avg_activeness,avg_notif_open_rate,primary_window,primary_window_range,primary_window_prob,expected_ctr_primary,secondary_window,secondary_window_range,secondary_window_prob,expected_ctr_secondary,learning_source
+SEG_00_CHU_CRI,Low Activity Users,churned,critical,0.034,0.066,evening,18:00-20:59,1.0,18.95,evening,18:00-20:59,1.0,18.95,experiment_results
+SEG_00_CHU_HIG,Low Activity Users,churned,high,0.043,0.089,evening,18:00-20:59,1.0,14.31,evening,18:00-20:59,1.0,14.31,experiment_results
+SEG_00_INA_CRI,Low Activity Users,inactive,critical,0.015,0.044,evening,18:00-20:59,1.0,13.31,evening,18:00-20:59,1.0,13.31,experiment_results
+SEG_00_INA_HIG,Low Activity Users,inactive,high,0.02,0.047,evening,18:00-20:59,1.0,12.03,evening,18:00-20:59,1.0,12.03,experiment_results
+SEG_00_PAI_HIG,Low Activity Users,paid,high,0.367,0.35,evening,18:00-20:59,1.0,5.61,evening,18:00-20:59,1.0,5.61,experiment_results
+SEG_00_PAI_MED,Low Activity Users,paid,medium,0.315,0.298,evening,18:00-20:59,1.0,12.74,evening,18:00-20:59,1.0,12.74,experiment_results
+SEG_00_TRI_HIG,Low Activity Users,trial,high,0.229,0.275,evening,18:00-20:59,1.0,15.04,evening,18:00-20:59,1.0,15.04,experiment_results
+SEG_00_TRI_LOW,Low Activity Users,trial,low,0.427,0.471,evening,18:00-20:59,1.0,14.19,evening,18:00-20:59,1.0,14.19,experiment_results
+SEG_00_TRI_MED,Low Activity Users,trial,medium,0.309,0.365,evening,18:00-20:59,1.0,15.95,evening,18:00-20:59,1.0,15.95,experiment_results
+SEG_01_PAI_HIG,Moderately Active Users,paid,high,0.324,0.367,evening,18:00-20:59,1.0,12.0,evening,18:00-20:59,1.0,12.0,experiment_results
+SEG_01_PAI_LOW,Moderately Active Users,paid,low,0.587,0.466,evening,18:00-20:59,1.0,12.3,evening,18:00-20:59,1.0,12.3,experiment_results
+SEG_01_PAI_MED,Moderately Active Users,paid,medium,0.418,0.39,evening,18:00-20:59,1.0,17.05,evening,18:00-20:59,1.0,17.05,experiment_results
+SEG_01_TRI_HIG,Moderately Active Users,trial,high,0.245,0.246,evening,18:00-20:59,1.0,11.99,evening,18:00-20:59,1.0,11.99,experiment_results
+SEG_01_TRI_LOW,Moderately Active Users,trial,low,0.376,0.436,evening,18:00-20:59,1.0,14.39,evening,18:00-20:59,1.0,14.39,experiment_results
+SEG_01_TRI_MED,Moderately Active Users,trial,medium,0.297,0.361,evening,18:00-20:59,1.0,20.04,evening,18:00-20:59,1.0,20.04,experiment_results

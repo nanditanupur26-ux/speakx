@@ -1,0 +1,13 @@
+{
+  "north_star_metric": null,
+  "justification": [],
+  "measurable_proxy": {
+    "name": null,
+    "definition": "Count of monthly active learners who maintain a 7+ day practice streak.",
+    "formula": "Monthly active learners with streak >= 7 days",
+    "time_window": "Monthly",
+    "reason": "The knowledge bank explicitly defines this as the primary metric for sustained engagement and habit formation."
+  },
+  "supporting_metrics": [],
+  "confidence_note": "High confidence because the knowledge bank explicitly names the primary metric and supporting metrics."
+}

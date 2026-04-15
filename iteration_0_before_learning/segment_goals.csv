@@ -1,0 +1,13 @@
+segment_id,segment_name,lifecycle_stage,user_count_in_cohort,churn_risk,avg_activeness_score,top_octolysis_drive,recommended_notif_freq,primary_goal,sub_goal_1,sub_goal_2,sub_goal_3,recommended_features,north_star_lever,core_drive,success_metric,communication_priority,churn_risk_response_strategy,north_star_alignment_note,day,day_focus
+SEG_00,Low Activity Users,churned,291,critical,0.036,Ownership,1,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label critical,unknown,,
+SEG_00,Low Activity Users,inactive,200,high,0.016,Ownership,1,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label high,unknown,,
+SEG_00,Low Activity Users,paid,2,medium,0.341,Ownership,2,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label medium,unknown,,
+SEG_00,Low Activity Users,trial,193,high,0.209,Ownership,2,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label high,unknown,,
+SEG_00,Low Activity Users,trial,1,low,0.474,Ownership,2,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label low,unknown,,
+SEG_00,Low Activity Users,trial,140,medium,0.317,Ownership,2,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label medium,unknown,,
+SEG_01,Moderately Active Users,paid,2,high,0.234,Accomplishment,1,ERROR: Gemini response could not be parsed,,,,,unknown,Accomplishment,unknown,low,Fallback used for churn label high,unknown,,
+SEG_01,Moderately Active Users,paid,370,low,0.583,Accomplishment,2,ERROR: Gemini response could not be parsed,,,,,unknown,Accomplishment,unknown,low,Fallback used for churn label low,unknown,,
+SEG_01,Moderately Active Users,paid,93,medium,0.37,Accomplishment,2,ERROR: Gemini response could not be parsed,,,,,unknown,Accomplishment,unknown,low,Fallback used for churn label medium,unknown,,
+SEG_01,Moderately Active Users,trial,64,high,0.235,Accomplishment,2,ERROR: Gemini response could not be parsed,,,,,unknown,Accomplishment,unknown,low,Fallback used for churn label high,unknown,,
+SEG_01,Moderately Active Users,trial,4,low,0.443,Ownership,2,ERROR: Gemini response could not be parsed,,,,,unknown,Ownership,unknown,low,Fallback used for churn label low,unknown,,
+SEG_01,Moderately Active Users,trial,140,medium,0.332,Accomplishment,2,ERROR: Gemini response could not be parsed,,,,,unknown,Accomplishment,unknown,low,Fallback used for churn label medium,unknown,,
