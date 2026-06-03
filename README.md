@@ -6,7 +6,7 @@ Project Aurora is a machine-learning–based personalization pipeline designed t
 
 ## Pipeline Overview
 
-The system is organized into four main stages.
+The system is organized into four main stages. 
 
 ### 1. User Segmentation
 
